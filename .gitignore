@@ -1,0 +1,24 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE (contains remote server deployment config and local paths)
+.idea/
+
+# Model weights (too large for GitHub; host on Hugging Face / cloud drive instead)
+SaveModels/
+*.bin
+*.pt
+*.pth
+*.safetensors
+Generator/outputs/*/generator/model/
+
+# Run logs
+logs/
+Filter/logs/
+
+# Data / experiment outputs (code-only upload)
+Data/
+Filter/data/
+Checkpoint/
+Generator/outputs/
